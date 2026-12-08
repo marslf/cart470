@@ -146,3 +146,143 @@ We regrouped and talked to Sabine. Once moral was back up, we switched gears com
 These feel completely fresh and new, we are hoping that VK likes one of these and gives us real concrete feedback so that we can actually start coding :D (if it feels like I am repeating myself, it is because I am). 
 
 The team is doing well, we are communicating well and adapting to each other's shedules. Everyone is supporting one another when unexpecting things come up or when someone is busy. Moral definetly went down after that last call but the fact that we are all in this together with Sabine being so understanding and supportive (thank youuuu), it is all good. 
+
+## Week 6
+
+So last week, VK did NOT like our designs at all (despite it being a hybrid of exactly what they said they liked the previous week but oh well...) so we have pivoted!
+We stopped trusting our creative vision and are now following VK's simplified vague concept. 
+
+So we met with VK again to show them completely new prototype concepts that lean more simple but still experiment with different layouts, textures, images, effects, etc. 
+VK liked these versions more. We did get some less vague feedback. They do not want images to overlap and they want a gallery and medical cold sterile vibe.
+No image overlap definitely helps with coding and organization on our end, but we all agree we would have loved to know this information before when we were attempting to create depth and visual interest with the layout.
+
+VK shockingly liked the prototype that the entire team disliked and we were not even planning on showing. They liked the layout, especially how simple and "hospital-like" the feel was.
+We need to finalize the website's structure, layout, and overall visual direction. The more time this part takes, the less time we have to actually code. 
+This delay is a little bit frustrating because at any point in the last 6 weeks, VK could have told us more clearly what their vision was and what they were looking for. 
+
+We’re considering using React for the front end because of the challenges we anticipate with pure JavaScript.
+Only Marge and Michael have React experience, but the rest of the team is open to learning the basics.
+
+Next steps: Begin programming and continue adapting the website based on VK’s feedback.
+
+## Week 7
+
+This week we have our midterm presentation. Tatiana, Scarlet and I focused on preparing the script and the slides for it.
+We focused a lot on the process of working through these prototypes and tried to keep a positive light on even some of the more frustrating issues we are going to talk about.
+Once we finalized the script, Tatiana and I divided it up and tried our very best to make it as fair as possible. 
+
+I am in charge on talking about part 1 of the prototype process, however that part we did divide up the details since 4 of us each made our own separate initial prototype.
+I am additionally going to be talking about the issues and challenges we faced during this process like the lack of clarity on the vision VK had.
+
+We do not have a scheduled meeting with VK this week, that said, we are going to send them a video of the progress Marge and Michael have made on our first actual coded start. 
+They have been working on it using. We will be joining their efforts after. the midterm presentation of course.
+
+At this phase in the semester, we have a finished prototype and overall design on Figma after getting the approval of VK Preston.
+We also have a low-fidelity prototype of the eventual season builder interface/content management system and 
+have started the code for the website, white focusing on the scroll component which is the main parent of all other components.
+
+This past week has been a little crazy and hectic so I did not feel like I was able to contribute as much or be as productive as other weeks,
+nonetheless I did try my best and put in effort where I could. My team was super understanding as we are all in very similar boats.
+
+## Week 8
+
+Last week was the presentation so we were pretty locked in with that and then the week kind of flew by with everything else going on 
+(exposcience being a highlight, with Micheal getting his laptop boggerified by a wet-nosed child followed by my unending giggles). 
+We did not meet with VK which was lowkey a relief because we were able to get work done without being told that we were making bad progress by following their previous instructions they forgot about.
+Hearing about everyone else's projects during the midterm presentations was really engaging and fun because everyone had such different experiences, objectives, struggles, etc. 
+
+Our own presentation went overall pretty good to me, despite some rockiness here and there. 
+Looking at the big picture, we said what we wanted to say, even if the intro was a little rocky we recovered and did good. 
+Working on the script and slides with Tatiana was fun and we worked really well together as a duo. We get along and work off of each others ideas well.
+
+Michael and Marge have been working on the actual website using React and TypeScript. We had a meeting and they showed us the progress they've made. 
+They got the disappearing nav bar, the visual grain and vignette, and the start of a layout done. 
+I really like the look of it, we all do, and that is also the reason why we worry that VK won't like it and will make us change everything... but oh well what can we do but roll with the punches?
+I want to help with the coding and asked Marge and Michael how I could but they said that Tatiana and I could instead sort through the images and try to make selections and layouts for fall.
+
+We have a meeting scheduled with VK this Wednesday and I am simply at the edge of my seat to know what VK thinks about the progress we have made so far.
+I truly hope they like it so we can keep working. 
+
+## Week 9
+
+We divided up the tasks that we need to get done, and I ended up taking responsibility for the landing page. 
+I was honestly pretty excited about this because I've been wanting to get more involved in the actual coding side of the project. Yay!
+
+I started working on the landing page by looking at the existing website and trying to figure out how to make my page fit into the visual direction 
+we had already established. 
+I wanted it to feel consistent with the rest of the website without just copying the existing layout. 
+I started with the basic structure, figuring out where the introduction, credits, and season navigation would go,
+and then moved on to styling things like the background texture, vignette, image placement, and overall layout. 
+I also started experimenting with making the season images clickable so they can eventually serve as navigation to the different pages.
+
+The whole process has definitely involved a bit of a learning curve. 
+I had never used Next.js before, and while I have experience with coding, 
+getting familiar with a new framework and understanding how everything in the project fits together took some time. 
+I also wanted to make sure I wasn't messing with anything my teammates had already built, 
+so there was a bit of figuring things out as I went. 
+I am trying to approach it one step at a time rather than getting ahead of myself and attempting to build everything at once.
+
+The landing page is absolutely not finished or final yet, and there are still plenty of things I want to experiment with and improve, 
+but I think I have a pretty solid start considering this is my first time working with Next.js. 
+I'm happy with the progress I've made so far, especially because 
+I'm finally getting to do some actual coding on the project rather than just planning and discussing what we want to make. 
+I'm also really looking forward to seeing what everyone else has been working on and how all our individual pieces will eventually come together. 
+It's nice to feel like we're moving into the building stage of the project!
+
+## Week 10 
+
+This week was mostly about continuing to refine the landing page and adding a little more life to it. 
+I added the animation for the four season images, which now slowly orbit around a shared central point while staying upright. 
+I think it adds some movement and makes the landing page feel a bit less static without being too distracting. 
+I also fixed the season names so they appear on top of their respective images rather than awkwardly sitting underneath them. Small changes, 
+but they make a difference!
+
+I also experimented with adding a faded effect around the edges of the images to make them blend more into the background. 
+Unfortunately, after trying it out, I decided to scrap that idea because it didn't really match the rest of the website's aesthetic,
+which VK wants to give more of a sterile clean feel.
+
+For next week, I want to start replacing the placeholder images with the actual seasonal images and finally get rid of all that beautiful, extremely informative lorem ipsum. 
+Hopefully VK will have given us the information we need by then so we can start putting in the real content. We also want to work on making the landing page editable through an editor, 
+similar to the one Michael built for the season pages. 
+That way, the landing page won't be something we have to manually dig into the code to update every time, 
+like if information changes, new team members join, or if they want to announce events.
+
+Another idea we've been discussing is adding a transition from the landing page into the current season. 
+The four season images will act as buttons for navigating to each individual season, 
+but we'd also like to experiment with a smoother transition that takes visitors directly into whichever season matches the actual time of year. 
+I think that could be a really nice touch and make the whole experience feel more connected to the changing seasons.
+
+Overall, I'm happy with how the landing page is coming along. 
+It's nice to be able to experiment with little details, see them actually working, and occasionally realize that something 
+I thought would look great absolutely does not. Progress! Progress! Progress!!! 
+
+## Week 11
+
+This week, I continued working on the Falls / Chutes landing page, but shifted a lot of my attention towards building the editor that will allow the client to manage the website's content themselves. 
+I wanted to make sure that the different sections of the landing page could be edited without having to go directly into the code every time something needed to be changed.
+
+Honestly, getting started with this was a little tricky. I haven't really done this kind of coding in a hot minute, 
+and there were definitely moments where I had to stop and figure out how everything was supposed to communicate with each other. 
+Between the editor, the API, the saved data, and the actual public page, there were quite a few moving parts. However, once I started understanding how everything connected, 
+it became really fun to work on. One of the most satisfying moments was finally getting the saving functionality to work! 
+Changes made in the editor now actually update the content displayed on the public landing page, which felt like a pretty big milestone.
+
+I also worked on reorganizing the editor to reflect the structure requested by the client. 
+I added separate editable fields for the introduction, partners, presenters, IF& Collective, the artists, and website development credits, 
+while keeping the existing event management and season image selection features. The idea is to make the whole thing as accessible and straightforward as possible for the client, 
+so they can manage their content without needing to touch the code themselves.
+
+There is still quite a bit to do on the actual public-facing page, though. While the editor now has the fields for the new sections, 
+I still need to properly integrate all of them into the landing page so that they appear in the right order. I've also started working on the formatting, particularly for the introductory text,
+where I want the bold introductory paragraph and the regular introduction to be visually distinct. 
+Another thing I would really like to figure out is implementing some kind of rich-text editor, so the client can format different parts of the same text area with bold, italics, 
+and other styling options instead of needing a separate field for every little thing. I think this would make the editor much more flexible and useful in the long run.
+
+I will admit that the approaching deadline is starting to feel a little stressful, especially since the project is due next week 
+and there are still quite a few things I want to polish and finish. At the same time, I'm actually pretty happy with how much progress I've made, 
+especially considering that I was initially a little rusty with this kind of coding. 
+I feel like I've learned a lot just by figuring things out as I go, and it's been nice to take on a bigger coding role in the project rather than only working on the visual design side of things.
+
+My plan is to really lock in on Thursday and Friday and dedicate that time to getting as much of the remaining work done as possible. 
+The main priorities will be integrating all the new sections into the actual landing page, refining the layout and text formatting, 
+and making sure everything works properly with the editor and saved content. There's definitely a lot to do, but I'm hoping to get everything into a good place before the deadline. Time to lock in!
