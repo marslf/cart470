@@ -286,3 +286,22 @@ I feel like I've learned a lot just by figuring things out as I go, and it's bee
 My plan is to really lock in on Thursday and Friday and dedicate that time to getting as much of the remaining work done as possible. 
 The main priorities will be integrating all the new sections into the actual landing page, refining the layout and text formatting, 
 and making sure everything works properly with the editor and saved content. There's definitely a lot to do, but I'm hoping to get everything into a good place before the deadline. Time to lock in!
+
+## Week 12
+
+The war is almost over, the semester is finally coming to an end, and we have a functionning website! We made it!!!
+This week was mostly about finishing up the landing page and its editor, polishing the remaining details, and making sure evrything we had been working on actually works together.
+
+I spent a lot of time expanding the landing page and making sure all the new sections were properly integrated. The page now includes the Partners, Upcoming Events, and For Presenters sections, along with the additional information and contact details requested by VK. I also made sure that things like the events, technical rider, contact information, and footer can all be edited through the editor. The goal was to make the page as flexible as possible so that VK can update information in the future without needing someone to go into the code every time.
+
+One of the bigger things I worked on was improving the text editing experience. I managed to implement rich-text formatting, so the client can select specific parts of a text and make them bold, italic, or underlined. This was something I really wanted to get working because having to create separate fields for every little formatting difference would have made the editor unnecessarily complicated. I also worked on making sure the formatting appears correctly both while editing and on the actual public landing page.
+
+I also continued working on the multilingual functionality, making sure the content can be independently edited in English, French, and Spanish. On top of that, I worked on the season image selection and upload functionality, including previews and editable alt text. There were quite a few little things to figure out along the way, and I definitely spent some time debugging issues that were not immediately obvious. But seeing all these different features come together has been really satisfying.
+
+Another thing I worked on was documenting the landing page and editor features for the project README. I put together notes explaining what had been implemented and how the different parts work, which Marge and Tatiana then used when writing the README.
+
+Looking back, I think taking responsibility for the landing page was one of the best things I could have done this semester. I started out with a pretty basic understanding of the existing project and very little experience with Next.js, and now I've built a fairly substantial part of the website, including an editor that communicates with the API and saves content for the public page. There were definitely moments where I had absolutely no idea what was going on, and plenty of times where one tiny change somehow broke three other things, but I learned a lot by working through those problems.
+
+Of course, there are still things that could be added and polished with more time. I don't think any project ever feels completely finished, especially when there are so many possibilities for what could be added. But I'm happy with where we managed to get the project, and I think we have something that VK can actually continue working with and updating beyond this semester.
+
+Overall, I'm really proud of the work I've contributed and of how much I've learned throughout this project. It was a bit of a journey getting here, to say the least, but I'm glad I got the opportunity to take on more of the coding side of things. I went from wanting to get more involved with the actual website development to building and maintaining an entire section of it. Not bad at all!!! I am so happy with all the hard work we all put in this!!!
